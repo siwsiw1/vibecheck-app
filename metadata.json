@@ -1,0 +1,6 @@
+{
+  "name": "VibeCheck",
+  "description": "AI Group Chat Vibe Analyzer - Memahami dinamika sosial, vibe kolektif, dan kepribadian anggota grup chat WhatsApp, Telegram, atau Discord kamu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
